@@ -1,0 +1,60 @@
+[
+  {
+    "id": "generic-react-best-practices",
+    "title": "React best practices",
+    "suggestedName": "react-best-practices",
+    "summary": "Generic React advice.",
+    "confidence": 0.5,
+    "reasons": [
+      "React was detected, but this alone is not repo-specific."
+    ],
+    "evidence": [
+      {
+        "kind": "dependency",
+        "reason": "React detected.",
+        "confidence": 0.5
+      }
+    ],
+    "relevantFiles": [],
+    "suggestedReviewExample": {
+      "userTask": "Use React best practices.",
+      "expectedSkillUsage": "This candidate should be rejected.",
+      "relevantFiles": [],
+      "expectedAgentBehavior": [
+        "Reject this candidate as too generic."
+      ],
+      "reviewerChecklist": [
+        "Confirm no generic skill was generated."
+      ],
+      "validationCommands": []
+    },
+    "rejectionReason": "Generic React advice is explicitly below the skill quality bar.",
+    "rejected": true
+  },
+  {
+    "id": "generic-clean-code",
+    "title": "Clean code",
+    "suggestedName": "clean-code",
+    "summary": "Generic clean code advice.",
+    "confidence": 0.4,
+    "reasons": [
+      "Every repository benefits from clean code, so this is not a repo-specific workflow."
+    ],
+    "evidence": [],
+    "relevantFiles": [],
+    "suggestedReviewExample": {
+      "userTask": "Write clean code.",
+      "expectedSkillUsage": "This candidate should be rejected.",
+      "relevantFiles": [],
+      "expectedAgentBehavior": [
+        "Reject this candidate as too generic."
+      ],
+      "reviewerChecklist": [
+        "Confirm no generic skill was generated."
+      ],
+      "validationCommands": []
+    },
+    "rejectionReason": "Generic clean-code guidance is not useful as a repo-specific skill.",
+    "rejected": true
+  }
+]
