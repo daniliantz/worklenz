@@ -1,0 +1,501 @@
+{
+  "repoRoot": "/Users/artem/Desktop/ai-coding/worklenz",
+  "repoName": "worklenz",
+  "packageManager": "npm",
+  "packageBins": [],
+  "languages": [
+    "JavaScript",
+    "JSON",
+    "TypeScript",
+    "TypeScript React",
+    "CSS",
+    "Markdown",
+    "SCSS"
+  ],
+  "frameworks": [
+    "React",
+    "Vite",
+    "Express",
+    "TypeScript",
+    "Tailwind CSS",
+    "Node.js"
+  ],
+  "packageScripts": {
+    "worklenz-backend:test": "cd worklenz-backend && npm run test",
+    "worklenz-backend:start": "cd worklenz-backend && npm run start",
+    "worklenz-backend:dev": "cd worklenz-backend && npm run dev",
+    "worklenz-backend:dev:all": "cd worklenz-backend && npm run dev:all",
+    "worklenz-backend:build": "cd worklenz-backend && npm run build",
+    "worklenz-backend:build:dev": "cd worklenz-backend && npm run build:dev",
+    "worklenz-backend:build:prod": "cd worklenz-backend && npm run build:prod",
+    "worklenz-backend:clean": "cd worklenz-backend && npm run clean",
+    "worklenz-backend:compile": "cd worklenz-backend && npm run compile",
+    "worklenz-backend:compile:dev": "cd worklenz-backend && npm run compile:dev",
+    "worklenz-backend:compile:prod": "cd worklenz-backend && npm run compile:prod",
+    "worklenz-backend:copy": "cd worklenz-backend && npm run copy",
+    "worklenz-backend:copy:assets": "cd worklenz-backend && npm run copy:assets",
+    "worklenz-backend:copy:views": "cd worklenz-backend && npm run copy:views",
+    "worklenz-backend:copy:config": "cd worklenz-backend && npm run copy:config",
+    "worklenz-backend:copy:shared": "cd worklenz-backend && npm run copy:shared",
+    "worklenz-backend:watch": "cd worklenz-backend && npm run watch",
+    "worklenz-backend:watch:ts": "cd worklenz-backend && npm run watch:ts",
+    "worklenz-backend:watch:assets": "cd worklenz-backend && npm run watch:assets",
+    "worklenz-backend:minify": "cd worklenz-backend && npm run minify",
+    "worklenz-backend:compress": "cd worklenz-backend && npm run compress",
+    "worklenz-backend:swagger": "cd worklenz-backend && npm run swagger",
+    "worklenz-backend:inline-queries": "cd worklenz-backend && npm run inline-queries",
+    "worklenz-backend:sonar": "cd worklenz-backend && npm run sonar",
+    "worklenz-backend:tsc": "cd worklenz-backend && npm run tsc",
+    "worklenz-backend:test:watch": "cd worklenz-backend && npm run test:watch",
+    "worklenz-frontend:start": "cd worklenz-frontend && npm run start",
+    "worklenz-frontend:dev": "cd worklenz-frontend && npm run dev",
+    "worklenz-frontend:prebuild": "cd worklenz-frontend && npm run prebuild",
+    "worklenz-frontend:build": "cd worklenz-frontend && npm run build",
+    "worklenz-frontend:dev-build": "cd worklenz-frontend && npm run dev-build",
+    "worklenz-frontend:serve": "cd worklenz-frontend && npm run serve",
+    "worklenz-frontend:format": "cd worklenz-frontend && npm run format",
+    "worklenz-frontend:test": "cd worklenz-frontend && npm run test",
+    "worklenz-frontend:test:run": "cd worklenz-frontend && npm run test:run",
+    "worklenz-frontend:test:coverage": "cd worklenz-frontend && npm run test:coverage",
+    "worklenz-frontend:test:ui": "cd worklenz-frontend && npm run test:ui"
+  },
+  "workspaces": [],
+  "importantDirectories": [
+    {
+      "path": "src",
+      "reason": "main source tree (3726 detected files)",
+      "confidence": 0.95
+    },
+    {
+      "path": "public",
+      "reason": "static assets (2909 detected files)",
+      "confidence": 0.95
+    },
+    {
+      "path": "locales",
+      "reason": "locale dictionaries (966 detected files)",
+      "confidence": 0.95
+    },
+    {
+      "path": "components",
+      "reason": "shared UI components (319 detected files)",
+      "confidence": 0.95
+    },
+    {
+      "path": "pages",
+      "reason": "route-level page components (244 detected files)",
+      "confidence": 0.95
+    },
+    {
+      "path": "features",
+      "reason": "feature modules and state (133 detected files)",
+      "confidence": 0.95
+    },
+    {
+      "path": "types",
+      "reason": "shared type definitions (99 detected files)",
+      "confidence": 0.95
+    },
+    {
+      "path": "auth",
+      "reason": "authentication and authorization code (90 detected files)",
+      "confidence": 0.95
+    },
+    {
+      "path": "controllers",
+      "reason": "controller layer (84 detected files)",
+      "confidence": 0.95
+    },
+    {
+      "path": "routes",
+      "reason": "HTTP route definitions (68 detected files)",
+      "confidence": 0.95
+    },
+    {
+      "path": "shared",
+      "reason": "shared adapters and utilities (58 detected files)",
+      "confidence": 0.95
+    },
+    {
+      "path": "commands",
+      "reason": "CLI or task command modules (57 detected files)",
+      "confidence": 0.95
+    },
+    {
+      "path": "middlewares",
+      "reason": "request middleware (53 detected files)",
+      "confidence": 0.95
+    },
+    {
+      "path": "api",
+      "reason": "API surface (49 detected files)",
+      "confidence": 0.95
+    },
+    {
+      "path": "ui",
+      "reason": "UI primitives and shared components (48 detected files)",
+      "confidence": 0.95
+    },
+    {
+      "path": "validators",
+      "reason": "validation helpers (47 detected files)",
+      "confidence": 0.95
+    },
+    {
+      "path": "i18n",
+      "reason": "localization and i18n code (41 detected files)",
+      "confidence": 0.95
+    },
+    {
+      "path": "hooks",
+      "reason": "shared hooks (29 detected files)",
+      "confidence": 0.95
+    },
+    {
+      "path": "content",
+      "reason": "content data and content models (18 detected files)",
+      "confidence": 0.95
+    },
+    {
+      "path": "services",
+      "reason": "service layer (16 detected files)",
+      "confidence": 0.95
+    },
+    {
+      "path": "views",
+      "reason": "view-level UI modules (15 detected files)",
+      "confidence": 0.95
+    },
+    {
+      "path": "app",
+      "reason": "application routes or app-level source (14 detected files)",
+      "confidence": 0.95
+    },
+    {
+      "path": "models",
+      "reason": "domain or DTO models (7 detected files)",
+      "confidence": 0.7833333333333334
+    },
+    {
+      "path": "docs",
+      "reason": "project documentation (6 detected files)",
+      "confidence": 0.75
+    },
+    {
+      "path": "cli",
+      "reason": "CLI command code (6 detected files)",
+      "confidence": 0.75
+    },
+    {
+      "path": "layouts",
+      "reason": "layout and shell components (6 detected files)",
+      "confidence": 0.75
+    },
+    {
+      "path": "lib",
+      "reason": "shared application utilities (4 detected files)",
+      "confidence": 0.6833333333333333
+    },
+    {
+      "path": "styles",
+      "reason": "global styles (4 detected files)",
+      "confidence": 0.6833333333333333
+    },
+    {
+      "path": "scripts",
+      "reason": "project scripts and tooling (3 detected files)",
+      "confidence": 0.65
+    },
+    {
+      "path": "tests",
+      "reason": "test suite (3 detected files)",
+      "confidence": 0.65
+    },
+    {
+      "path": "clients",
+      "reason": "API or integration clients (3 detected files)",
+      "confidence": 0.65
+    },
+    {
+      "path": "client",
+      "reason": "API or integration client code (3 detected files)",
+      "confidence": 0.65
+    },
+    {
+      "path": "bin",
+      "reason": "CLI entry points (2 detected files)",
+      "confidence": 0.6166666666666667
+    },
+    {
+      "path": "messages",
+      "reason": "translation messages (2 detected files)",
+      "confidence": 0.6166666666666667
+    }
+  ],
+  "entryPoints": [],
+  "routePatterns": [
+    {
+      "kind": "express",
+      "files": [
+        "worklenz-backend/src/app.ts",
+        "worklenz-backend/src/controllers/auth-controller.ts",
+        "worklenz-backend/src/controllers/index-controller.ts",
+        "worklenz-backend/src/decorators/handle-exceptions.ts",
+        "worklenz-backend/src/interfaces/worklenz-request.ts",
+        "worklenz-backend/src/interfaces/worklenz-response.ts",
+        "worklenz-backend/src/middlewares/image-to-webp.ts",
+        "worklenz-backend/src/middlewares/map-tasks-to-bulk-update.ts",
+        "worklenz-backend/src/middlewares/schema-validator.ts",
+        "worklenz-backend/src/middlewares/validators/avatar-validator.ts",
+        "worklenz-backend/src/middlewares/validators/body-name-validator.ts",
+        "worklenz-backend/src/middlewares/validators/bulk-tasks-phase-validators.ts",
+        "worklenz-backend/src/middlewares/validators/bulk-tasks-priority-validators.ts",
+        "worklenz-backend/src/middlewares/validators/bulk-tasks-status-validator.ts",
+        "worklenz-backend/src/middlewares/validators/bulk-tasks-validator.ts",
+        "worklenz-backend/src/middlewares/validators/clients-body-validator.ts",
+        "worklenz-backend/src/middlewares/validators/gantt-tasks-query-params-validator.ts",
+        "worklenz-backend/src/middlewares/validators/gantt-tasks-range-params-validator.ts",
+        "worklenz-backend/src/middlewares/validators/home-task-body-validator.ts",
+        "worklenz-backend/src/middlewares/validators/id-param-validator.ts"
+      ],
+      "summary": "Express route or app setup was detected.",
+      "confidence": 0.8
+    }
+  ],
+  "apiPatterns": [
+    {
+      "kind": "node-http-routes",
+      "files": [
+        "worklenz-backend/src/controllers/access-controls-controller.ts",
+        "worklenz-backend/src/controllers/account-deletion-controller.ts",
+        "worklenz-backend/src/controllers/activity-logs-controller.ts",
+        "worklenz-backend/src/controllers/admin-center-controller.ts",
+        "worklenz-backend/src/controllers/attachment-controller.ts",
+        "worklenz-backend/src/controllers/auth-controller.ts",
+        "worklenz-backend/src/controllers/aws-ses-controller.ts",
+        "worklenz-backend/src/controllers/billing-controller.ts",
+        "worklenz-backend/src/controllers/clients-controller.ts",
+        "worklenz-backend/src/controllers/custom-columns-controller.ts",
+        "worklenz-backend/src/controllers/gantt-controller.ts",
+        "worklenz-backend/src/controllers/home-page-controller.ts",
+        "worklenz-backend/src/controllers/index-controller.ts",
+        "worklenz-backend/src/controllers/job-titles-controller.ts",
+        "worklenz-backend/src/controllers/labels-controller.ts",
+        "worklenz-backend/src/controllers/logs-controller.ts",
+        "worklenz-backend/src/controllers/notification-controller.ts",
+        "worklenz-backend/src/controllers/overview-controller.ts",
+        "worklenz-backend/src/controllers/personal-overview-controller.ts",
+        "worklenz-backend/src/controllers/profile-settings-controller.ts"
+      ],
+      "summary": "Node HTTP routing files or dependencies were detected.",
+      "confidence": 0.78
+    }
+  ],
+  "testPatterns": [
+    {
+      "tool": "vitest",
+      "files": [
+        "worklenz-backend/src/tests/.gitkeep",
+        "worklenz-backend/src/tests/constants.spec.ts",
+        "worklenz-backend/src/tests/test.spec.ts",
+        "worklenz-frontend/src/pages/auth/__tests__/AuthenticatingPage.test.tsx",
+        "worklenz-frontend/src/pages/auth/__tests__/ForgotPasswordPage.test.tsx",
+        "worklenz-frontend/src/pages/auth/__tests__/LoggingOutPage.test.tsx",
+        "worklenz-frontend/src/pages/auth/__tests__/LoginPage.test.tsx",
+        "worklenz-frontend/src/pages/auth/__tests__/SignupPage.test.tsx",
+        "worklenz-frontend/src/pages/auth/__tests__/VerifyResetEmailPage.test.tsx"
+      ],
+      "commands": [
+        "worklenz-backend:test: cd worklenz-backend && npm run test",
+        "worklenz-backend:test:watch: cd worklenz-backend && npm run test:watch",
+        "worklenz-frontend:test: cd worklenz-frontend && npm run test",
+        "worklenz-frontend:test:run: cd worklenz-frontend && npm run test:run",
+        "worklenz-frontend:test:coverage: cd worklenz-frontend && npm run test:coverage",
+        "worklenz-frontend:test:ui: cd worklenz-frontend && npm run test:ui"
+      ],
+      "confidence": 0.86
+    },
+    {
+      "tool": "jest",
+      "files": [
+        "worklenz-backend/src/tests/.gitkeep",
+        "worklenz-backend/src/tests/constants.spec.ts",
+        "worklenz-backend/src/tests/test.spec.ts",
+        "worklenz-frontend/src/pages/auth/__tests__/AuthenticatingPage.test.tsx",
+        "worklenz-frontend/src/pages/auth/__tests__/ForgotPasswordPage.test.tsx",
+        "worklenz-frontend/src/pages/auth/__tests__/LoggingOutPage.test.tsx",
+        "worklenz-frontend/src/pages/auth/__tests__/LoginPage.test.tsx",
+        "worklenz-frontend/src/pages/auth/__tests__/SignupPage.test.tsx",
+        "worklenz-frontend/src/pages/auth/__tests__/VerifyResetEmailPage.test.tsx"
+      ],
+      "commands": [
+        "worklenz-backend:test: cd worklenz-backend && npm run test",
+        "worklenz-backend:test:watch: cd worklenz-backend && npm run test:watch",
+        "worklenz-frontend:test: cd worklenz-frontend && npm run test",
+        "worklenz-frontend:test:run: cd worklenz-frontend && npm run test:run",
+        "worklenz-frontend:test:coverage: cd worklenz-frontend && npm run test:coverage",
+        "worklenz-frontend:test:ui: cd worklenz-frontend && npm run test:ui"
+      ],
+      "confidence": 0.82
+    },
+    {
+      "tool": "testing-library",
+      "files": [
+        "worklenz-backend/src/tests/.gitkeep",
+        "worklenz-backend/src/tests/constants.spec.ts",
+        "worklenz-backend/src/tests/test.spec.ts",
+        "worklenz-frontend/src/pages/auth/__tests__/AuthenticatingPage.test.tsx",
+        "worklenz-frontend/src/pages/auth/__tests__/ForgotPasswordPage.test.tsx",
+        "worklenz-frontend/src/pages/auth/__tests__/LoggingOutPage.test.tsx",
+        "worklenz-frontend/src/pages/auth/__tests__/LoginPage.test.tsx",
+        "worklenz-frontend/src/pages/auth/__tests__/SignupPage.test.tsx",
+        "worklenz-frontend/src/pages/auth/__tests__/VerifyResetEmailPage.test.tsx"
+      ],
+      "commands": [
+        "worklenz-backend:test: cd worklenz-backend && npm run test",
+        "worklenz-backend:test:watch: cd worklenz-backend && npm run test:watch",
+        "worklenz-frontend:test: cd worklenz-frontend && npm run test",
+        "worklenz-frontend:test:run: cd worklenz-frontend && npm run test:run",
+        "worklenz-frontend:test:coverage: cd worklenz-frontend && npm run test:coverage",
+        "worklenz-frontend:test:ui: cd worklenz-frontend && npm run test:ui"
+      ],
+      "confidence": 0.76
+    }
+  ],
+  "ciPipelines": [
+    {
+      "provider": "github-actions",
+      "files": [
+        ".github/workflows/build-images.yaml"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "path": "README.md",
+      "title": "📥 Clone the repository",
+      "summary": "<div align=\"center\">"
+    },
+    {
+      "path": "docs/enhanced-task-management-technical-guide.md",
+      "title": "Enhanced Task Management: Technical Guide",
+      "summary": "The Enhanced Task Management system is a comprehensive React-based interface built on top of WorkLenz's existing task infrastructure. It provides a modern, grouped view with drag-and-drop functionality, bulk operations, and responsive design."
+    },
+    {
+      "path": "docs/enhanced-task-management-user-guide.md",
+      "title": "Enhanced Task Management: User Guide",
+      "summary": "The Enhanced Task Management system provides a modern, grouped view of your tasks with advanced features like drag-and-drop, bulk operations, and dynamic grouping. This system builds on WorkLenz's existing task infrastructure while offering improved productivity and organization tools."
+    },
+    {
+      "path": "docs/recurring-tasks-user-guide.md",
+      "title": "Recurring Tasks: User Guide",
+      "summary": "Recurring tasks are tasks that repeat automatically on a schedule you choose. This helps you save time and ensures important work is never forgotten. For example, you can set up a recurring task for weekly team meetings, monthly reports, or daily check-ins."
+    },
+    {
+      "path": "docs/recurring-tasks.md",
+      "title": "Recurring Tasks Cron Job Documentation",
+      "summary": "The recurring tasks cron job automates the creation of tasks based on predefined templates and schedules. It ensures that tasks are generated at the correct intervals without manual intervention, supporting efficient project management and timely task assignment."
+    },
+    {
+      "path": "docs/task-progress-guide-for-users.md",
+      "title": "WorkLenz Task Progress Guide for Users",
+      "summary": "WorkLenz offers three different ways to track and calculate task progress, each designed for different project management needs. This guide explains how each method works and when to use them."
+    },
+    {
+      "path": "docs/task-progress-methods.md",
+      "title": "Task Progress Tracking Methods in WorkLenz",
+      "summary": "WorkLenz supports three different methods for tracking task progress, each suitable for different project management approaches:"
+    },
+    {
+      "path": "worklenz-backend/README.md",
+      "title": "Worklenz Backend",
+      "summary": "This is the Express.js/TypeScript backend for the Worklenz project management application."
+    },
+    {
+      "path": "worklenz-backend/database/README.md",
+      "title": "Worklenz Database",
+      "summary": "All database DDLs, DMLs and migrations relates to the application should be stored here as well."
+    },
+    {
+      "path": "worklenz-backend/database/migrations/README.md",
+      "summary": "Migrations should be executed out in the sequence specified by the filename. They should be removed once the migrations"
+    },
+    {
+      "path": "worklenz-backend/database/pg-migrations/README.md",
+      "title": "Node-pg-migrate Migrations",
+      "summary": "This directory contains database migrations managed by node-pg-migrate."
+    },
+    {
+      "path": "worklenz-backend/src/middlewares/validators/README.md",
+      "summary": "Validators are expressjs middlewares that validate the request body."
+    },
+    {
+      "path": "worklenz-backend/src/public/tinymce/README.md",
+      "title": "TinyMCE",
+      "summary": "The world's #1 open source rich text editor."
+    },
+    {
+      "path": "worklenz-frontend/README.md",
+      "title": "Worklenz - React Frontend",
+      "summary": "Worklenz is a project management application built with React, TypeScript, and Ant Design. The project is bundled using [Vite](https://vitejs.dev/)."
+    }
+  ],
+  "configFiles": [
+    {
+      "path": "worklenz-backend/.eslintrc.json",
+      "kind": "eslint"
+    },
+    {
+      "path": "worklenz-backend/jest.config.js",
+      "kind": "jest"
+    },
+    {
+      "path": "worklenz-backend/package.json",
+      "kind": "package manifest"
+    },
+    {
+      "path": "worklenz-backend/src/public/tinymce/package.json",
+      "kind": "package manifest"
+    },
+    {
+      "path": "worklenz-backend/tsconfig.json",
+      "kind": "typescript"
+    },
+    {
+      "path": "worklenz-frontend/.prettierrc",
+      "kind": "prettier"
+    },
+    {
+      "path": "worklenz-frontend/jest.config.js",
+      "kind": "jest"
+    },
+    {
+      "path": "worklenz-frontend/package.json",
+      "kind": "package manifest"
+    },
+    {
+      "path": "worklenz-frontend/postcss.config.js",
+      "kind": "postcss"
+    },
+    {
+      "path": "worklenz-frontend/tailwind.config.js",
+      "kind": "tailwind"
+    },
+    {
+      "path": "worklenz-frontend/tsconfig.json",
+      "kind": "typescript"
+    },
+    {
+      "path": "worklenz-frontend/vitest.config.ts",
+      "kind": "vitest"
+    }
+  ],
+  "generatedFilePatterns": [
+    "*openapi* / *swagger*"
+  ],
+  "doNotEditPatterns": [
+    "package-lock.json",
+    "*openapi* / *swagger*"
+  ],
+  "analyzedFileCount": 4385
+}
